@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-28T15:38:34.345Z",
-  "lastChecked": "2026-11-29",
+  "lastUpdated": "2026-11-30T19:25:36.526Z",
+  "lastChecked": "2026-11-30",
   "events": [
     {
       "date": "2026-10-01",
@@ -588,6 +588,15 @@
       "description": ""
     },
     {
+      "date": "2027-01-13",
+      "title": "Wednesday Night Improv: January Show",
+      "venue": "Hen & Chicken",
+      "time": "19:30",
+      "type": "show",
+      "url": "https://tiltimprov.co.uk/shows/wednesday-night-improv-13-january-2027/",
+      "description": ""
+    },
+    {
       "date": "2027-01-14",
       "title": "SHOWSTOPPER! THE IMPROVISED MUSICAL",
       "venue": "Bristol Old Vic",
@@ -693,6 +702,15 @@
       "time": "19:30",
       "type": "show",
       "url": "https://thewardrobetheatre.com/shows/closer-each-day/",
+      "description": ""
+    },
+    {
+      "date": "2027-02-10",
+      "title": "Wednesday Night Improv: February Show",
+      "venue": "Hen & Chicken",
+      "time": "19:30",
+      "type": "show",
+      "url": "https://tiltimprov.co.uk/shows/wednesday-night-improv-10-february-2027/",
       "description": ""
     },
     {
