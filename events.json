@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-03T07:41:01.759Z",
-  "lastChecked": "2026-12-04",
+  "lastUpdated": "2026-12-05T15:44:00.653Z",
+  "lastChecked": "2026-12-05",
   "events": [
     {
       "date": "2026-11-03",
@@ -603,6 +603,15 @@
       "time": "19:30",
       "type": "show",
       "url": "https://thewardrobetheatre.com/shows/failing-forward-fooling-with-ed-rapley-friends/",
+      "description": ""
+    },
+    {
+      "date": "2027-03-02",
+      "title": "The Drag Dungeoneers – 5th Birthday Special",
+      "venue": "Wardrobe Theatre",
+      "time": "19:30",
+      "type": "show",
+      "url": "https://thewardrobetheatre.com/shows/the-drag-dungeoneers/",
       "description": ""
     },
     {
