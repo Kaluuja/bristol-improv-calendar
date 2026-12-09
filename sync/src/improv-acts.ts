@@ -35,6 +35,7 @@ export const IMPROV_ACTS: string[] = [
   'Closer Each Day',
   'Up the Antics',
   'Tales From The Wasteland',
+  'Will Gawned', // teacher: courses at Sparks Bristol via Headfirst
   // Touring
   'Kool Story Bro',
   'Showstopper',
