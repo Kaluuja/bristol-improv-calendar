@@ -10,7 +10,7 @@ Checked against the code in September 2026. The list of sources in use lives in 
 | `prsc` | PRSC | ICS feed (`prsc.org.uk/?post_type=tribe_events&ical=1…`) via `helpers/ics-parser.ts` |
 | `hen-and-chicken` | Hen & Chicken | ICS feed (`henandchicken.com/?post_type=tribe_events&ical=1…`) via `helpers/ics-parser.ts` |
 | `wardrobe-theatre` | Wardrobe Theatre | **WordPress shows API** (`/wp-json/wp/v2/shows`) to find current shows the Wardrobe tags as "Improv", or that say improv / unscripted / made up on the spot. Then each show page's `.instance` rows for dates and times. Shows the Wardrobe tags as Improv skip the exclusions below; ones matched on wording alone go through the classifier like any other event. If the API fails it falls back to `FALLBACK_SHOWS` (Closer Each Day, Impromptu Shakespeare). |
-| `bristol-folk-house` | The Folk House | HTML: `/live-music/?page=N`, up to 8 pages |
+| `bristol-folk-house` | The Folk House | HTML: `/whats-on` (one page of `a[data-event]` cards; redesigned Dec 2026). Courses at `/courses-and-workshops` are not scraped |
 | `tobacco-factory` | Tobacco Factory Theatres | HTML: `/whats-on/` |
 | `bristol-beacon` | Bristol Beacon | HTML: site search for "improv" |
 | `bristol-old-vic` | Bristol Old Vic | HTML: `/whats-on`, up to 6 pages, then each show page for its description (the classifier needs it: titles like "Kool Story Bro" say nothing) and performance times (latest per day) |
