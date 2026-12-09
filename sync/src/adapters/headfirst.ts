@@ -54,6 +54,11 @@ export class HeadfirstAdapter implements SourceAdapter {
       '/whats-on/the-wardrobe-theatre',
       '/whats-on/the-folk-house',
       '/whats-on/loco-klub',
+      // Courses and workshops aren't in the comedy/theatre listings. Category
+      // listings only cover the next week or so, so courses booked weeks ahead
+      // need their venue's page too (Sparks: Will Gawned's courses).
+      '/event-listings/workshops-and-classes',
+      '/whats-on/sparks-bristol',
     ];
 
     // Step 1: Fetch all pages and collect JSON-LD times into a combined map
