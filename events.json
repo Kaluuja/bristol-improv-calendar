@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T21:15:49.622Z",
-  "lastChecked": "2026-12-09",
+  "lastUpdated": "2026-12-10T22:58:32.500Z",
+  "lastChecked": "2026-12-10",
   "events": [
     {
       "date": "2026-11-03",
@@ -274,11 +274,11 @@
     },
     {
       "date": "2026-12-09",
-      "title": "Wednesday Night Improv: December Show Christmas Special!",
+      "title": "Wednesday Night Improv: December Show Christmas Special",
       "venue": "Hen & Chicken",
       "time": "19:30–22:00",
       "type": "show",
-      "url": "https://tiltimprov.co.uk/shows/wednesday-night-improv-9-december-2026/",
+      "url": "https://tiltimprov.co.uk/shows/",
       "description": ""
     },
     {
@@ -405,6 +405,15 @@
       "time": "11:00",
       "type": "workshop",
       "url": "https://tiltimprov.co.uk/school/workshops/new-year-new-improviser/",
+      "description": ""
+    },
+    {
+      "date": "2027-01-11",
+      "title": "Improv Performance Basics with Will Gawned - 4 week course, Monday evenings",
+      "venue": "Sparks Bristol",
+      "time": "18:30",
+      "type": "workshop",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/sparks-bristol/mon-11-jan-improv-performance-basics-with-will-gawned-4-week-course-monday-evenings-168286",
       "description": ""
     },
     {
