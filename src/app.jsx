@@ -356,17 +356,6 @@
         setViewModeRaw(v);
         try { localStorage.setItem('bristolImprovView', v); } catch {}
       };
-      // Site notice bar, hidden once dismissed. Bump the key (or change it for
-      // a new notice) when the wording changes so it shows again.
-      // Dec 2026: Headfirst listings not coming through. Was the BIT closure notice.
-      const BIT_NOTICE_KEY = 'bristolImprovHeadfirstNoticeHidden-v1';
-      const [bitNoticeHidden, setBitNoticeHidden] = useState(() => {
-        try { return localStorage.getItem(BIT_NOTICE_KEY) === 'true'; } catch { return false; }
-      });
-      const hideBitNotice = () => {
-        setBitNoticeHidden(true);
-        try { localStorage.setItem(BIT_NOTICE_KEY, 'true'); } catch {}
-      };
       const [lastUpdated, setLastUpdated] = useState(null);
       const [lastChecked, setLastChecked] = useState(null);
       const [viewYear, setViewYear] = useState(new Date().getFullYear());
@@ -1111,13 +1100,14 @@
         </div>
       );
 
-      const bitLine = !bitNoticeHidden && (
-        <div className="bit-line">
+      // Site notice bar: always shown, can't be dismissed. Set to null to hide.
+      // Dec 2026: Headfirst listings not coming through. Was the BIT closure notice.
+      const bitLine = (
+        <div className="bit-line" role="status">
           <span>
             Heads up: events listed on Headfirst aren't reaching the calendar at the moment, so some shows and workshops may be missing. We're working on it.{' '}
             <a href={FEEDBACK_FORM_URL} target="_blank" rel="noopener noreferrer" data-goatcounter-click="headfirst-notice-form">Tell us about one we've missed</a>
           </span>
-          <button className="bit-x" onClick={hideBitNotice} aria-label="Dismiss notice">{iconX}</button>
         </div>
       );
 
@@ -1514,9 +1504,10 @@
             .chip[aria-pressed="true"] { background: var(--primary-bg); color: var(--primary-fg); border-color: var(--primary-bg); font-weight: 700; }
             select.chip { padding: 0 10px; }
             .chip-gap { width: 6px; }
-            .bit-line { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 2px; }
-            .bit-line a { color: var(--text); font-weight: 600; }
-            .bit-x { width: 32px; height: 32px; border: 0; background: transparent; color: var(--muted); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+            .bit-bar { flex-shrink: 0; padding: 10px 24px; background: #F2B705; color: #0E1734; }
+            .bit-line { font-size: 14px; line-height: 1.45; font-weight: 600; }
+            .bit-line a { color: #0E1734; font-weight: 700; text-decoration: underline; }
+            .app .bit-line a:focus-visible { outline-color: #0E1734; }
 
             /* FOCUS: pop-ups take focus themselves only as a fallback; keyboard users always see a ring */
             .sheet:focus, .modal-content:focus { outline: none; }
@@ -1609,8 +1600,7 @@
             .fbtn.on { background: #F2B705; }
             .fbtn span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
             .fbtn svg { flex: none; }
-            .bit-bar { padding: 10px 16px; background: var(--other); border-bottom: 1px solid var(--line); }
-            .bit-bar .bit-line { justify-content: space-between; line-height: 1.45; }
+            .bit-bar.phone { padding: 10px 16px; }
 
             /* SHEETS (event, filters, subscribe) */
             .sheet-overlay { position: fixed; inset: 0; background: rgba(5,9,25,0.6); z-index: 100; display: flex; align-items: center; justify-content: center; padding: 24px; }
@@ -1715,7 +1705,6 @@
                   <button className={`fbtn${venueFilter !== 'all' ? ' on' : ''}`} onClick={() => setShowFilters(true)}><span>{venueButtonLabel}</span>{iconDown}</button>
                 </div>
               </div>
-              {bitLine && <div className="bit-bar">{bitLine}</div>}
             </>
           ) : (
             <div className="filterbar">
@@ -1737,9 +1726,9 @@
                   </select>
                 </label>
               </nav>
-              {bitLine}
             </div>
           )}
+          {bitLine && <div className={`bit-bar${isPhone ? ' phone' : ''}`}>{bitLine}</div>}
 
           {loading ? (
             <div className="loading">
