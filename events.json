@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T12:25:09.975Z",
-  "lastChecked": "2026-12-21",
+  "lastUpdated": "2026-12-22T14:15:36.205Z",
+  "lastChecked": "2026-12-22",
   "events": [
     {
       "date": "2026-11-03",
@@ -408,6 +408,15 @@
       "description": ""
     },
     {
+      "date": "2027-01-08",
+      "title": "Improv: This Is Your Musical: The Improvised Musical",
+      "venue": "Hen & Chicken",
+      "time": "20:00–22:30",
+      "type": "show",
+      "url": "https://tiltimprov.co.uk/shows/this-is-your-musical-8-january-2027/",
+      "description": ""
+    },
+    {
       "date": "2027-01-10",
       "title": "New Year, New Improviser - Improv Workshop",
       "venue": "Hen & Chicken",
@@ -561,6 +570,15 @@
       "description": ""
     },
     {
+      "date": "2027-01-31",
+      "title": "The Improv Jam",
+      "venue": "Zed Alley",
+      "time": "19:00",
+      "type": "jam",
+      "url": "https://www.headfirstbristol.co.uk/whats-on/zed-alley/sun-31-jan-the-improv-jam-169326",
+      "description": ""
+    },
+    {
       "date": "2027-02-06",
       "title": "Instant Wit! The Best in Improvised Comedy",
       "venue": "Alma Tavern & Theatre",
@@ -582,7 +600,7 @@
       "date": "2027-02-10",
       "title": "Wednesday Night Improv: February Show",
       "venue": "Hen & Chicken",
-      "time": "19:30",
+      "time": "19:15",
       "type": "show",
       "url": "https://tiltimprov.co.uk/shows/wednesday-night-improv-10-february-2027/",
       "description": ""
