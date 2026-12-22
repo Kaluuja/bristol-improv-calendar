@@ -356,9 +356,10 @@
         setViewModeRaw(v);
         try { localStorage.setItem('bristolImprovView', v); } catch {}
       };
-      // BIT closure notice (Oct 2026), hidden once dismissed. Bump the key's
-      // version when the wording changes so it shows again.
-      const BIT_NOTICE_KEY = 'bristolImprovBitNoticeHidden-v2';
+      // Site notice bar, hidden once dismissed. Bump the key (or change it for
+      // a new notice) when the wording changes so it shows again.
+      // Dec 2026: Headfirst listings not coming through. Was the BIT closure notice.
+      const BIT_NOTICE_KEY = 'bristolImprovHeadfirstNoticeHidden-v1';
       const [bitNoticeHidden, setBitNoticeHidden] = useState(() => {
         try { return localStorage.getItem(BIT_NOTICE_KEY) === 'true'; } catch { return false; }
       });
@@ -1113,10 +1114,8 @@
       const bitLine = !bitNoticeHidden && (
         <div className="bit-line">
           <span>
-            The Bristol Improv Theatre closed in October.{' '}
-            <a href="https://buttondown.com/Kaluuja" target="_blank" rel="noopener noreferrer" data-goatcounter-click="bit-notice-roundup">Read the roundup</a>
-            {' · '}
-            <a href="https://improvtheatre.co.uk/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="bit-notice-statement">BIT statement</a>
+            Heads up: events listed on Headfirst aren't reaching the calendar at the moment, so some shows and workshops may be missing. We're working on it.{' '}
+            <a href={FEEDBACK_FORM_URL} target="_blank" rel="noopener noreferrer" data-goatcounter-click="headfirst-notice-form">Tell us about one we've missed</a>
           </span>
           <button className="bit-x" onClick={hideBitNotice} aria-label="Dismiss notice">{iconX}</button>
         </div>
